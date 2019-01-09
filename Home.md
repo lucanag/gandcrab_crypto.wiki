@@ -26,12 +26,12 @@ The constant is the usual “expand 32-byte k”, the key is “@hashbreaker Dan
 
 8. With the use of Salsa the key stream is XOR-d with the file contents.
 
-### Encrypted files
+### Encrypted file content
 1.	File content encrypted by the Salsa with them unique key and nonce.
 2.	Salsa key encrypted by the generated RSA-2048 public.
 3.	Salsa nonce encrypted by the generated RSA-2048 public.
 
-### “GandCrab key” in the ransom note:
+### The “GandCrab key” in the ransom note
 1.	Salsa key encrypted by the embedded RSA-2048 public
 2.	Salsa nonce encrypted by the embedded RSA-2048 public
 3.	Generated RSA private key encoded by Salsa (with the previous key and nonce)
