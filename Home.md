@@ -1,4 +1,4 @@
-# Encryption
+# GandCrab Ransomware - Encryption
 
 ![Encryption](http://malwarenotes.com/img/first.png)
 1. First it decodes an embedded RSA-2048 public key with the Salsa stream cipher method. The Salsa has an initial state which goes through on a QuarterRound function to generate the key stream. The key stream is XOR-d with the plain text.
